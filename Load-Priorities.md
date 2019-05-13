@@ -54,9 +54,15 @@ This means all `onMessage` events for every module will be processed before any 
 
 # Changing or Setting Priorities
 
-Internally, on startup, Farage will look for `.prio` files in the `./config/priority/` directory. These files should correspond directly to any `.fso` files located in `./modules/`. Their format is `<module_basename>.prio`.  
+Internally, Farage will look for `.prio` files in the `./config/priority/` directory on startup.  
 
-These files can be avoided entirely. You can simplify the process with the `modules priority` console command. For help, type `modules priority` into your Farage console.  
+These files should correspond directly to any `.fso` files located in `./modules/`.  
+
+Their format is `<module_basename>.prio`.  
+
+These files can be avoided entirely by simplifying the process with the `modules priority` console command.  
+
+For help, type `modules priority` into your Farage console.  
 
 A module can also set its own priority on startup. This is generally useful if the module knows it will be overriding certain features.  
 

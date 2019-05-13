@@ -52,3 +52,27 @@ If at any point during processing `PLUGIN_HANDLED` is returned, processing will 
 
 This means all `onMessage` events for every module will be processed before any chat commands get triggered.  
 
+# Changing or Setting Priorities
+
+Internally, on startup, Farage will look for `.prio` files in the `./config/priority/` directory. These files should correspond directly to any `.fso` files located in `./modules/`. Their format is `<module_basename>.prio`.  
+
+These files can be avoided entirely. You can simplify the process with the `modules priority` console command. For help, type `modules priority` into your Farage console.  
+
+A module can also set its own priority on startup. This is generally useful if the module knows it will be overriding certain features.  
+
+The `onModulesLoaded` event is a special event that is triggered on startup after the last module has been loaded:
+```cpp
+extern "C" int onModulesLoaded(Handle &handle, int event, void *iterator, void *position, void *foo, void *bar)
+{
+    std::vector<Farage::Handle*>::iterator &it = *(std::vector<Farage::Handle*>::iterator*)(iterator);
+    if (handle.getLoadPriority() != 0)
+    {
+        handle.setLoadPriority(0);
+        it = recallGlobal()->plugins.begin() + (*(size_t*)(position));
+    }
+    return PLUGIN_CONTINUE;
+}
+```
+This can potentially be a dangerous event, because changing load priority can cause an iterator invalidation from within the loop. This is why `void *iterator` is passed to the function. No matter the type of modification you do here, you should always revalidate the iterator before returning.  
+
+This particular example will set its own load priority to `0` upon loading, unless it is already set to `0`, so it will generally only do anything the very first time it is loaded at startup.

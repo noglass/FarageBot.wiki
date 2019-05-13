@@ -186,9 +186,7 @@ Compiled `.fso` files can be found in `./source/modules/compiled/`.
 
 Stay tuned, it's coming soon!  
 
-Your second module will be a bit more in depth.  
-
-It will cover: 
+Your second module will be a bit more in depth covering:
 * Events
 * Detailed chat and console commands
 * Functional gvars

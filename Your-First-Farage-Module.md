@@ -33,7 +33,7 @@ extern "C" Info Module
     FARAGE_API_VERSION
 };
 ```
-It is important to not change the 5th argument. This allows the Farage Engine determine which version of the API the module was compiled with. Do not use this as a "required API version" or "required engine version". This is strictly used by Farage to determine if the module is compatible with itself when loading. Setting this value to something else may however prove useful if you really do know better than the engine, but you might also need to manually change your engine's API value as well.
+It is important to not change the 5th argument. This allows the Farage Engine to determine which version of the API the module was compiled with. Do not use this as a "required API version" or "required engine version". This is strictly used by Farage to determine if the module is compatible with itself when loading. Setting this value to something else may however prove useful if you really do know better than the engine, but you might also need to manually change your engine's API value as well.
 
 Nothing in this struct, aside from the API version, has any functional value. It is only used for displaying info on the module and crediting the author.
 
@@ -63,7 +63,7 @@ extern "C" int onModuleStart(Handle &handle, Global *global)
 ```
 `Farage::Handle &handle` is this modules handle. Everything about the module is contained here.  
 
-The `Farage::Global` struct contains all the information that gets shared between the Farage Engine and every module. Every module's pointer is stored within it as well. This means any module has access to any other module as well.  
+The `Farage::Global` struct contains all the information that gets shared between the Farage Engine and every module. Every module's pointer is stored within it, this means any module has access to any other module as well.  
 This is also how your module will access the Farage *Runtime* API. Most of the runtime functions are methods for interacting directly with Discord, like sending messages.
 
 `Farage::recallGlobal(global);` is absolutely required to be here within your `onModuleStart` event. Many internal API functions rely on the plugin having stored the `Farage::Global*` information locally and this is the only place the Farage Engine will send this pointer to the module itself.  

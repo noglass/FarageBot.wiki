@@ -73,7 +73,7 @@ extern "C" int onModulesLoaded(Handle &handle, int event, void *iterator, void *
     std::vector<Farage::Handle*>::iterator &it = *(std::vector<Farage::Handle*>::iterator*)(iterator);
     if (handle.getLoadPriority() != 0)
     {
-        handle.setLoadPriority(0);
+        handle.setLoadPriority(0,true);
         it = recallGlobal()->plugins.begin() + (*(size_t*)(position));
     }
     return PLUGIN_CONTINUE;

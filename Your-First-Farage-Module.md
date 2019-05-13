@@ -118,7 +118,7 @@ int pingCmd(Handle &handle, int argc, const std::string argv[], const Message &m
 `Farage::messageReply` replies to a `Farage::Message` with a basic text message.  
 
 The return value from a command callback determines the Farage Engine's future behavior of processing the triggering message.  
-By returning `PLUGIN_HANDLED` the engine understands that processing of this message has reached its completion and no further action is required. If any other plugins, that have higher priority than the current plugin, have also registered a command by the same name, they will not be triggered.  
+By returning `PLUGIN_HANDLED` the engine understands that processing of this message has reached its completion and no further action is required. If any other plugins, that have lower priority than the current plugin, have also registered a command by the same name, they will not be triggered.  
 
 If this is not the desired behavior, you can return `PLUGIN_CONTINUE`, which will make the engine act as if nothing happened and further processing is required. For console commands, this will make the engine output an `Unknown command` error, even if the callback executed completely.
 

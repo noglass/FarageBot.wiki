@@ -89,7 +89,7 @@ This will register a new chat command, "ping". The callback for this command is 
 ```
 This will create a chat hook on a regex pattern.  
 `"chat"` is a brief name for the hook. This name can be used to lookup the hook later and modify or "unhook" it.  
-`"."` is the regex pattern to match against chat text. This particular pattern will match every message that contains text, meaning no embeds or uploads unless that also contain text.
+`"."` is the regex pattern to match against chat text. This particular pattern will match every message that contains text, meaning no embeds or uploads unless they also contain text.  
 `nullptr` is the callback function. In this case, since we are passing `nullptr`, no function will be called on matching messages.  
 `HOOK_PRINT` is one of several allowed flags. Flags can be OR'd together. For our purposes of simply displaying chat messages, this is all we need. The engine will internally print the message in a somewhat pretty format with guild, channel, and user ID's resolved. The message will also be prefixed with the hook's name, so that's something to keep in mind when naming chat hooks with the `HOOK_PRINT` flag.
 

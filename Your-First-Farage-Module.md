@@ -167,7 +167,7 @@ int pingCmd(Handle &handle, int argc, const std::string argv[], const Message &m
     return PLUGIN_HANDLED;
 }
 ```
-Notice we have add the forward declaration for the `pingCmd` callback function before the `onModuleStart` event.
+Notice we have added the forward declaration for the `pingCmd` callback function before the `onModuleStart` event.
 
 # Building your module
 

@@ -88,9 +88,13 @@ This will register a new chat command, "ping". The callback for this command is 
     handle.hookChatPattern("chat",".",nullptr,HOOK_PRINT);
 ```
 This will create a chat hook on a regex pattern.  
+
 `"chat"` is a brief name for the hook. This name can be used to lookup the hook later and modify or "unhook" it.  
+
 `"."` is the regex pattern to match against chat text. This particular pattern will match every message that contains text, meaning no embeds or uploads unless they also contain text.  
+
 `nullptr` is the callback function. In this case, since we are passing `nullptr`, no function will be called on matching messages.  
+
 `HOOK_PRINT` is one of several allowed flags. Flags can be OR'd together. For our purposes of simply displaying chat messages, this is all we need. The engine will internally print the message in a somewhat pretty format with guild, channel, and user ID's resolved. The message will also be prefixed with the hook's name, so that's something to keep in mind when naming chat hooks with the `HOOK_PRINT` flag.
 
 ```cpp
@@ -118,6 +122,7 @@ int pingCmd(Handle &handle, int argc, const std::string argv[], const Message &m
 `Farage::messageReply` replies to a `Farage::Message` with a basic text message.  
 
 The return value from a command callback determines the Farage Engine's future behavior of processing the triggering message.  
+
 By returning `PLUGIN_HANDLED` the engine understands that processing of this message has reached its completion and no further action is required. If any other plugins, that have lower priority than the current plugin, have also registered a command by the same name, they will not be triggered.  
 
 If this is not the desired behavior, you can return `PLUGIN_CONTINUE`, which will make the engine act as if nothing happened and further processing is required. For console commands, this will make the engine output an `Unknown command` error, even if the callback executed completely.
@@ -166,7 +171,9 @@ Notice we have add the forward declaration for the `pingCmd` callback function b
 
 # Building your module
 
-In the `./source/modules/` directory, you will find a `build.sh` script, this script will handle everything for compiling your module in most cases. This module requires no further action, but if you create a module that requires other source files, you need to add other compile flags, or link libraries, etc... you can create a file in the same directory as your module.cpp file with the same base name as the module, but with the `.flags` extension and the build script will automatically treat everything in the file as compiler flags. (Argument processing is very difficult to get correct, so avoid using spaces, quotes, or escape sequences within arguments. A space will **always** split to the next argument. It's annoying and I'm trying to find a fix eventually...)  
+In the `./source/modules/` directory, you will find a `build.sh` script, this script will handle everything for compiling your module in most cases.  
+
+This module requires no further action, but if you create a module that requires other source files, you need to add other compile flags, or link libraries, etc... you can create a file in the same directory as your module.cpp file with the same base name as the module, but with the `.flags` extension and the build script will automatically treat everything in the file as compiler flags. (Argument processing is very difficult to get correct, so avoid using spaces, quotes, or escape sequences within arguments. A space will **always** split to the next argument. It's annoying and I'm trying to find a fix eventually...)  
 
 But I digress.. You can compile with the following command (be sure to be in the `./source/modules/` directory before running the script):
 ```sh

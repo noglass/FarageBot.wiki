@@ -28,6 +28,10 @@ A priority of `-2` will put it just before any with `-1`.
 
 # Order of Message-type Executions
 
+For the several types of triggers on message-triggered events, there is an order to them.  
+
+This order is not on a module to module basis, but rather on an event to event basis.  
+
 1. Check if the channel is currently ignored.
 2. Check if the user who sent the message is currently ignored.
 3. Process all Chat Hooks.
@@ -45,10 +49,6 @@ A priority of `-2` will put it just before any with `-1`.
 7. Process remaining module's commands.
 
 If at any point during processing `PLUGIN_HANDLED` is returned, processing will stop.  
-
-For the several types of triggers on message-triggered events, there is an order to them.  
-
-This order is not on a module to module basis, but rather on an event to event basis.  
 
 This means all `onMessage` events for every module will be processed before any chat commands get triggered.  
 

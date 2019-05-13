@@ -181,3 +181,16 @@ But I digress.. You can compile with the following command (be sure to be in the
 ```
 If you want to install the module automatically after a successful compile, you can pass the `--install` switch.  
 Compiled `.fso` files can be found in `./source/modules/compiled/`.
+
+# Your Second Module
+
+Stay tuned, it's coming soon!  
+
+Your second module will be a bit more in depth.  
+
+It will cover: 
+* Events
+* Detailed chat and console commands
+* Functional gvars
+* More hands on the Runtime API
+* And more!

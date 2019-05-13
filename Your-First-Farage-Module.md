@@ -64,7 +64,7 @@ extern "C" int onModuleStart(Handle &handle, Global *global)
 `Farage::Handle &handle` is this modules handle. Everything about the module is contained here.  
 
 The `Farage::Global` struct contains all the information that gets shared between the Farage Engine and every module. Every module's pointer is stored within it, this means any module has access to any other module as well.  
-This is also how your module will access the Farage *Runtime* API. Most of the runtime functions are methods for interacting directly with Discord, like sending messages.
+This is also how your module will access the Farage *Runtime* API. Most of the [runtime functions](https://github.com/nigelSaysHesHappy/FarageBot/blob/master/source/include/api/link.h) are methods for interacting directly with Discord, like sending messages.
 
 `Farage::recallGlobal(global);` is absolutely required to be here within your `onModuleStart` event. Many internal API functions rely on the plugin having stored the `Farage::Global*` information locally and this is the only place the Farage Engine will send this pointer to the module itself.  
 This function will store it if one is passed as the first argument. Otherwise it can be used to "recall" the stored pointer, but more information on this will be covered later.  

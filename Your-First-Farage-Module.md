@@ -46,7 +46,7 @@ extern "C" Info Module
     "nigel",
     "My very first Farage module ever!",
     VERSION,
-    "http://https://github.com/nigelSaysHesHappy/FarageBot/wiki/Your_First_Farage_Module",
+    "http://https://github.com/nigelSaysHesHappy/FarageBot/wiki/Your-First-Farage-Module",
     FARAGE_API_VERSION
 };
 ```

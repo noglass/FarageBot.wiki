@@ -4,13 +4,24 @@ This is still a big work in progress... Come back later.
 
 # Contents
 
-* [basics.h](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#basics.h)
+* [basics.h](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#basicsh)
 * * [strlower](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#strlower)
 * * [mtrand](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#mtrand)
 * * [recallGlobal](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#recallGlobal)
 * * [findGlobVar](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#findGlobVar)
 * * [consoleOut](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#consoleOut)
 * * [errorOut](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#errorOut)
+* * [debugOut](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#debugOut)
+* * [verboseOut](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#verboseOut)
+* * [saveAdminRoles](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#saveAdminRoles)
+* * [ignoreChannel](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#ignoreChannel)
+* * [ignoreUser](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#ignoreUser)
+* * [saveIgnoredChannels](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#saveIgnoredChannels)
+* * [saveIgnoredUsers](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#saveIgnoredUsers)
+* [admins.h](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#adminsh)
+* * [getAdminFlagBits](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#getAdminFlagBits)
+* * [getAdminFlagString](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#getAdminFlagString)
+
 
 # basics.h
 

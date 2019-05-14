@@ -2,7 +2,17 @@
 
 This is still a big work in progress... Come back later.
 
-# basic.h
+# Contents
+
+* [basics.h](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#basics.h)
+* * [strlower](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#strlower)
+* * [mtrand](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#mtrand)
+* * [recallGlobal](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#recallGlobal)
+* * [findGlobVar](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#findGlobVar)
+* * [consoleOut](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#consoleOut)
+* * [errorOut](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#errorOut)
+
+# basics.h
 
 ## strlower
 ```cpp

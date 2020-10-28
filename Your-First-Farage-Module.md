@@ -80,7 +80,7 @@ The standard practice for Farage modules is to create a gvar corresponding to th
 ```
 This will register a new chat command, "ping". The callback for this command is `pingCmd`, which we will cover next (We haven't actually declared this function yet, but it will be added in the final recap).  
 
-`Farage::AdminFlag::NOFLAG` means no admin flags are required to run this command. For more information about admin flags check out [api/admins.h](https://github.com/nigelSaysHesHappy/FarageBot/blob/master/source/include/api/admins.h). (Better documentation on this coming soon.)  
+`Farage::AdminFlag::NOFLAG` means no admin flags are required to run this command. For more information about admin flags check out [api/admins.h](../blob/master/source/include/api/admins.h). (Better documentation on this coming soon.)  
 
 `"Pong!"` is a brief description of the command, which can be viewed in the `cmdhelp` chat command, `help chat` console command, and `modules info` console command.
 
@@ -100,7 +100,7 @@ This will create a chat hook on a regex pattern.
 ```cpp
     handle.hookReaction("react",nullptr,HOOK_PRINT);
 ```
-This works similarly to chat hooks, except it hooks reactions. More options are accepted for react hooks. For our purposes, this is all we need. To see all options check out [api/handle.h](https://github.com/nigelSaysHesHappy/FarageBot/blob/master/source/include/api/handle.h#L150).
+This works similarly to chat hooks, except it hooks reactions. More options are accepted for react hooks. For our purposes, this is all we need. To see all options check out [api/handle.h](../blob/master/source/include/api/handle.h#L150).
 
 ```cpp
     return 0;

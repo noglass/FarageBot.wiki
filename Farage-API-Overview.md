@@ -4,7 +4,7 @@ This is still a big work in progress... Come back later.
 
 # Contents
 
-* [basics.h](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#basicsh)
+* [basics.h](#basicsh)
 * * [strlower](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#strlower)
 * * [mtrand](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#mtrand)
 * * [recallGlobal](https://github.com/nigelSaysHesHappy/FarageBot/wiki/Farage-API-Overview#recallGlobal)

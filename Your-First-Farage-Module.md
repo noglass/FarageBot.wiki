@@ -43,10 +43,10 @@ Nothing in this struct, aside from the API version, has any functional value. It
 extern "C" Info Module
 {
     "My First Module",
-    "nigel",
+    "Madison",
     "My very first Farage module ever!",
     VERSION,
-    "http://https://github.com/nigelSaysHesHappy/FarageBot/wiki/Your-First-Farage-Module",
+    "https://github.com/noglass/FarageBot/wiki/Your-First-Farage-Module",
     FARAGE_API_VERSION
 };
 ```
@@ -142,10 +142,10 @@ using namespace Farage;
 extern "C" Info Module
 {
     "My First Module",
-    "nigel",
+    "Madison",
     "My very first Farage module ever!",
     VERSION,
-    "http://https://github.com/nigelSaysHesHappy/FarageBot/wiki/Your_First_Farage_Module",
+    "https://github.com/noglass/FarageBot/wiki/Your_First_Farage_Module",
     FARAGE_API_VERSION
 };
 

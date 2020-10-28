@@ -78,7 +78,7 @@ The standard practice for Farage modules is to create a gvar corresponding to th
 ```cpp
     handle.regChatCmd("ping",&pingCmd,NOFLAG,"Pong!");
 ```
-This will register a new chat command, "ping". The callback for this command is `pingCmd`, which we will cover next (We haven't actually declared this function yet, but it will added in the final recap).  
+This will register a new chat command, "ping". The callback for this command is `pingCmd`, which we will cover next (We haven't actually declared this function yet, but it will be added in the final recap).  
 
 `Farage::AdminFlag::NOFLAG` means no admin flags are required to run this command. For more information about admin flags check out [api/admins.h](https://github.com/nigelSaysHesHappy/FarageBot/blob/master/source/include/api/admins.h). (Better documentation on this coming soon.)  
 
